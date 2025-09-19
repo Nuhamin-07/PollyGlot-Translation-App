@@ -16,7 +16,7 @@ export default function MainPage() {
     setLoading(true);
     fetch("https://router.huggingface.co/v1/chat/completions", {
       headers: {
-        Authorization: "Bearer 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",
+        Authorization: `Bearer ${import.meta.env.VITE_HF_TOKEN}`,
         "Content-Type": "application/json",
       },
       method: "POST",
